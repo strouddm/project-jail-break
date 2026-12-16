@@ -2,7 +2,7 @@
 
 **Can a small, cheap classifier catch harmful LLM conversations, and does it still work when the harm is spread across several turns?**
 
-Final project for **DATASCI 207: Applied Machine Learning**, UC Berkeley MIDS (Spring 2026), by David Stroud, Floriane Leynaud, Rachel Avram and Trevor Chan.
+Final project for **DATASCI 207: Applied Machine Learning**, UC Berkeley MIDS (Spring 2026), by Floriane Leynaud, Rachel Avram, Trevor Chan, and David Stroud.
 
 📄 [Final report](reports/DATASCI_207_%20Project_Jailbreak_Report.pdf) · 📊 [Presentation deck](reports/DS207%20Deck.pdf)
 
