@@ -156,4 +156,4 @@ data/raw/
 └── lmsys-chat/
 ```
 
-This README was created with the assistance of AI.
+*This README was drafted with AI assistance from my original notebook, presentation and analysis.*
