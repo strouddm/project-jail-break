@@ -2,9 +2,7 @@
 
 **Can a small, cheap classifier catch harmful LLM conversations, and does it still work when the harm is spread across several turns?**
 
-Final project for **DATASCI 207: Applied Machine Learning**, UC Berkeley MIDS (Spring 2026), by Floriane Leynaud, Rachel Avram, Trevor Chan, and David Stroud.
-
-📄 [Final report](reports/DATASCI_207_%20Project_Jailbreak_Report.pdf) · 📊 [Presentation deck](reports/DS207%20Deck.pdf)
+📄 [Final report](reports/project_jailbreak_report.pdf) · 📊 [Presentation deck](reports/project_jailbreak_deck.pdf)
 
 ---
 
@@ -31,7 +29,7 @@ Final project for **DATASCI 207: Applied Machine Learning**, UC Berkeley MIDS (S
 | **Qwen3 embeddings + FFNN** | **86%** | **83%** | **92.6%** |
 | ModernBERT (fine-tuned) | 83% | 72% | 91.4% |
 
-All results come from the [final report](reports/DATASCI_207_%20Project_Jailbreak_Report.pdf); ModernBERT's parameter count comes from the presentation deck. The report does not give a multi-turn PR-AUC for the baseline.
+All results come from the [final report](reports/project_jailbreak_report.pdf); ModernBERT's parameter count comes from the presentation deck. The report does not give a multi-turn PR-AUC for the baseline.
 
 ### Limitations
 
@@ -71,17 +69,6 @@ project-jail-break/
 | `david_embeddings.ipynb` | Qwen3 embedding generation |
 | `rachel_ffnn_models.ipynb` | FFNN on embeddings |
 | `trevor_modernBERT.ipynb` | ModernBERT fine-tuning |
-
-## Team and contributions
-
-| | Contributions |
-|---|---|
-| **Floriane Leynaud** | Project idea and background research; found the LMSYS dataset; EDA on both datasets; experimental design; baseline model and error analysis |
-| **Rachel Avram** | Preprocessing pipeline for both datasets; train/test EDA; FFNN model; repo polish; report and presentation |
-| **Trevor Chan** | EDA on SafeDialBench; ModernBERT model and its analysis; report and presentation |
-| **David Stroud** | Repository setup, README and contribution docs; dataset download script; WildGuardMix EDA; embedding model selection and embedding generation for the FFNN; report |
-
----
 
 ## Reproducing the work
 
@@ -155,5 +142,18 @@ data/raw/
 ├── wildguardmix/
 └── lmsys-chat/
 ```
+
+---
+
+## Team and contributions
+
+| | Contributions |
+|---|---|
+| **Floriane Leynaud** | Project idea and background research; found the LMSYS dataset; EDA on both datasets; experimental design; baseline model and error analysis |
+| **Rachel Avram** | Preprocessing pipeline for both datasets; train/test EDA; FFNN model; repo polish; report and presentation |
+| **Trevor Chan** | EDA on SafeDialBench; ModernBERT model and its analysis; report and presentation |
+| **David Stroud** | Repository setup, README and contribution docs; dataset download script; WildGuardMix EDA; embedding model selection and embedding generation for the FFNN; report |
+
+This began as a graduate course project in spring 2026.
 
 *This README was drafted with AI assistance from my original notebook, presentation and analysis.*
